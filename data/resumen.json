@@ -1,40 +1,40 @@
 {
- "actualizado": "27/12/2026 11:31",
+ "actualizado": "28/12/2026 11:44",
  "supers": {
   "vea": {
    "super": "Vea",
-   "productos": 6037,
-   "actualizado": "27/12/2026 08:59",
+   "productos": 6169,
+   "actualizado": "28/12/2026 09:13",
    "estado": "ok"
   },
   "dia": {
    "super": "Día",
-   "productos": 4703,
-   "actualizado": "27/12/2026 08:59",
+   "productos": 4683,
+   "actualizado": "28/12/2026 09:13",
    "estado": "ok"
   },
   "changomas": {
    "super": "ChangoMás",
-   "productos": 9761,
-   "actualizado": "27/12/2026 08:59",
+   "productos": 9605,
+   "actualizado": "28/12/2026 09:13",
    "estado": "ok"
   },
   "jumbo": {
    "super": "Jumbo",
-   "productos": 9324,
-   "actualizado": "27/12/2026 08:59",
+   "productos": 9303,
+   "actualizado": "28/12/2026 09:13",
    "estado": "ok"
   },
   "disco": {
    "super": "Disco",
-   "productos": 7881,
-   "actualizado": "27/12/2026 08:59",
+   "productos": 7976,
+   "actualizado": "28/12/2026 09:13",
    "estado": "ok"
   },
   "carrefour": {
    "super": "Carrefour",
-   "productos": 14283,
-   "actualizado": "27/12/2026 08:59",
+   "productos": 14120,
+   "actualizado": "28/12/2026 09:13",
    "estado": "ok"
   },
   "libertad": {
@@ -45,14 +45,14 @@
   },
   "cordiez": {
    "super": "Cordiez",
-   "productos": 5055,
-   "actualizado": "27/12/2026 08:59",
+   "productos": 5042,
+   "actualizado": "28/12/2026 09:13",
    "estado": "ok"
   },
   "toledo": {
    "super": "Toledo",
    "productos": 4358,
-   "actualizado": "27/12/2026 08:59",
+   "actualizado": "28/12/2026 09:13",
    "estado": "ok"
   },
   "atomo": {
@@ -69,14 +69,14 @@
   },
   "josimar": {
    "super": "Josimar",
-   "productos": 5419,
-   "actualizado": "27/12/2026 08:59",
+   "productos": 5384,
+   "actualizado": "28/12/2026 09:13",
    "estado": "ok"
   },
   "elnene": {
    "super": "El Nene",
-   "productos": 4510,
-   "actualizado": "27/12/2026 08:59",
+   "productos": 4513,
+   "actualizado": "28/12/2026 09:13",
    "estado": "ok"
   },
   "lacoope": {
