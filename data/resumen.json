@@ -1,40 +1,40 @@
 {
- "actualizado": "28/12/2026 11:44",
+ "actualizado": "29/12/2026 11:40",
  "supers": {
   "vea": {
    "super": "Vea",
-   "productos": 6169,
-   "actualizado": "28/12/2026 09:13",
+   "productos": 5802,
+   "actualizado": "29/12/2026 09:09",
    "estado": "ok"
   },
   "dia": {
    "super": "Día",
-   "productos": 4683,
-   "actualizado": "28/12/2026 09:13",
+   "productos": 4686,
+   "actualizado": "29/12/2026 09:09",
    "estado": "ok"
   },
   "changomas": {
    "super": "ChangoMás",
-   "productos": 9605,
-   "actualizado": "28/12/2026 09:13",
+   "productos": 9586,
+   "actualizado": "29/12/2026 09:09",
    "estado": "ok"
   },
   "jumbo": {
    "super": "Jumbo",
-   "productos": 9303,
-   "actualizado": "28/12/2026 09:13",
+   "productos": 9329,
+   "actualizado": "29/12/2026 09:09",
    "estado": "ok"
   },
   "disco": {
    "super": "Disco",
-   "productos": 7976,
-   "actualizado": "28/12/2026 09:13",
+   "productos": 7666,
+   "actualizado": "29/12/2026 09:09",
    "estado": "ok"
   },
   "carrefour": {
    "super": "Carrefour",
-   "productos": 14120,
-   "actualizado": "28/12/2026 09:13",
+   "productos": 13952,
+   "actualizado": "29/12/2026 09:09",
    "estado": "ok"
   },
   "libertad": {
@@ -45,15 +45,15 @@
   },
   "cordiez": {
    "super": "Cordiez",
-   "productos": 5042,
-   "actualizado": "28/12/2026 09:13",
+   "productos": 5048,
+   "actualizado": "29/12/2026 09:09",
    "estado": "ok"
   },
   "toledo": {
    "super": "Toledo",
    "productos": 4358,
    "actualizado": "28/12/2026 09:13",
-   "estado": "ok"
+   "estado": "error: HTTP Error 400: Bad Request"
   },
   "atomo": {
    "super": "Átomo",
@@ -69,14 +69,14 @@
   },
   "josimar": {
    "super": "Josimar",
-   "productos": 5384,
-   "actualizado": "28/12/2026 09:13",
+   "productos": 5350,
+   "actualizado": "29/12/2026 09:09",
    "estado": "ok"
   },
   "elnene": {
    "super": "El Nene",
-   "productos": 4513,
-   "actualizado": "28/12/2026 09:13",
+   "productos": 4495,
+   "actualizado": "29/12/2026 09:09",
    "estado": "ok"
   },
   "lacoope": {
