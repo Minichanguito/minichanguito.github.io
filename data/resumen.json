@@ -1,40 +1,40 @@
 {
- "actualizado": "30/12/2026 11:36",
+ "actualizado": "31/12/2026 11:35",
  "supers": {
   "vea": {
    "super": "Vea",
-   "productos": 5872,
-   "actualizado": "30/12/2026 09:05",
+   "productos": 6091,
+   "actualizado": "31/12/2026 09:05",
    "estado": "ok"
   },
   "dia": {
    "super": "Día",
-   "productos": 4719,
-   "actualizado": "30/12/2026 09:05",
+   "productos": 4718,
+   "actualizado": "31/12/2026 09:05",
    "estado": "ok"
   },
   "changomas": {
    "super": "ChangoMás",
-   "productos": 9611,
-   "actualizado": "30/12/2026 09:05",
+   "productos": 9651,
+   "actualizado": "31/12/2026 09:05",
    "estado": "ok"
   },
   "jumbo": {
    "super": "Jumbo",
-   "productos": 9353,
-   "actualizado": "30/12/2026 09:05",
+   "productos": 9671,
+   "actualizado": "31/12/2026 09:05",
    "estado": "ok"
   },
   "disco": {
    "super": "Disco",
-   "productos": 7983,
-   "actualizado": "30/12/2026 09:05",
+   "productos": 7959,
+   "actualizado": "31/12/2026 09:05",
    "estado": "ok"
   },
   "carrefour": {
    "super": "Carrefour",
-   "productos": 13966,
-   "actualizado": "30/12/2026 09:05",
+   "productos": 13750,
+   "actualizado": "31/12/2026 09:05",
    "estado": "ok"
   },
   "libertad": {
@@ -45,8 +45,8 @@
   },
   "cordiez": {
    "super": "Cordiez",
-   "productos": 5040,
-   "actualizado": "30/12/2026 09:05",
+   "productos": 5053,
+   "actualizado": "31/12/2026 09:05",
    "estado": "ok"
   },
   "toledo": {
@@ -69,14 +69,14 @@
   },
   "josimar": {
    "super": "Josimar",
-   "productos": 5213,
-   "actualizado": "30/12/2026 09:05",
+   "productos": 5272,
+   "actualizado": "31/12/2026 09:05",
    "estado": "ok"
   },
   "elnene": {
    "super": "El Nene",
-   "productos": 4490,
-   "actualizado": "30/12/2026 09:05",
+   "productos": 4548,
+   "actualizado": "31/12/2026 09:05",
    "estado": "ok"
   },
   "lacoope": {
