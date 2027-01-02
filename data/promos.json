@@ -1,5 +1,5 @@
 {
- "actualizado": "01/01/2027",
+ "actualizado": "02/01/2027",
  "nota": "Solo promos confirmadas en la página oficial del súper o del banco. Cada una se borra sola cuando pasa su fecha. Confirmá en caja antes de pagar.",
  "promos": [
   {
@@ -21,7 +21,7 @@
    "solo_para": null,
    "condiciones": "Es reintegro: te lo devuelven en la cuenta (hasta $20.000 por mes por cliente). Solo con tarjetas de crédito Visa o Mastercard del Banco Nación pagando con MODO BNA+.",
    "fuente": "https://bna.com.ar/Personas/DescuentosYPromociones/4496/dia-online/",
-   "verificado": "2027-01-01"
+   "verificado": "2027-01-02"
   },
   {
    "supers": [
@@ -49,7 +49,7 @@
    "zona": "San Juan",
    "solo_para": null,
    "fuente": "https://www.bancosanjuan.com/beneficios-supermercados",
-   "verificado": "2027-01-01",
+   "verificado": "2027-01-02",
    "tope": "No informado",
    "supers": [
     "vea"
@@ -69,7 +69,7 @@
    "zona": "San Juan",
    "solo_para": null,
    "fuente": "https://www.bancosanjuan.com/beneficios-supermercados",
-   "verificado": "2027-01-01",
+   "verificado": "2027-01-02",
    "tope": "No informado",
    "supers": [
     "changomas"
@@ -89,7 +89,7 @@
    "zona": "San Juan",
    "solo_para": "clientes con Cuenta Paquete Banco San Juan",
    "fuente": "https://www.bancosanjuan.com/beneficios-supermercados",
-   "verificado": "2027-01-01",
+   "verificado": "2027-01-02",
    "tope": "No informado",
    "supers": [
     "carrefour"
